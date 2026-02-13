@@ -1,0 +1,15 @@
+        .box{
+    color:thistle;
+    background-color: black;
+    font-size: 18px;
+    font-weight: bolder;
+    height: 200px;
+    width: 250px;
+    padding: 30px 30px 30px;
+    
+}
+.box:hover{
+    color: white;
+    background-color: black;
+    
+}
